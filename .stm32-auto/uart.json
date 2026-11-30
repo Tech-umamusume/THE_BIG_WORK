@@ -1,0 +1,6 @@
+{
+  "port": "USART2",
+  "baud": 115200,
+  "backup": "D:\\aaa_Engineering\\STM32_Project\\THE_BIG_WORK_AGAIN\\.stm32-auto\\backups\\uart-20261130-165752-934800",
+  "status": "configured"
+}
